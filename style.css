@@ -1,0 +1,388 @@
+/* =======================
+   RESET
+======================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f4f6f9;
+    color:#333;
+}
+
+/* =======================
+   HEADER
+======================= */
+
+header{
+    width:100%;
+    background:#1565c0;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    position:sticky;
+    top:0;
+    z-index:999;
+    box-shadow:0 3px 10px rgba(0,0,0,.2);
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+.logo i{
+    margin-right:8px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    margin:0 15px;
+    font-size:18px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#FFD54F;
+}
+
+.cart{
+    position:relative;
+    cursor:pointer;
+    font-size:25px;
+}
+
+.cart span{
+    position:absolute;
+    top:-10px;
+    right:-15px;
+    width:22px;
+    height:22px;
+    border-radius:50%;
+    background:red;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    font-size:12px;
+}
+
+/* =======================
+   HERO
+======================= */
+
+.hero{
+    height:85vh;
+    background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+    url("https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1500&q=80");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:22px;
+    margin-bottom:30px;
+}
+
+.btn{
+    text-decoration:none;
+    color:white;
+    background:#ff9800;
+    padding:15px 35px;
+    border-radius:40px;
+    font-size:18px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#ef6c00;
+}
+
+/* =======================
+   SEARCH
+======================= */
+
+.search{
+    padding:40px;
+    text-align:center;
+}
+
+.search input{
+    width:420px;
+    max-width:90%;
+    padding:15px;
+    border-radius:30px;
+    border:1px solid #ccc;
+    outline:none;
+    font-size:17px;
+}
+
+/* =======================
+   JUDUL
+======================= */
+
+section h2{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:35px;
+    color:#1565c0;
+}
+
+/* =======================
+   PRODUK
+======================= */
+
+#produk{
+    padding:30px 8% 70px;
+}
+
+.produk{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card h3{
+    margin:18px;
+    font-size:22px;
+}
+
+.card p{
+    margin:0 18px 15px;
+    color:#1565c0;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.card button{
+    width:88%;
+    margin:0 18px 18px;
+    padding:13px;
+    border:none;
+    border-radius:8px;
+    background:#1565c0;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.card button:hover{
+    background:#0d47a1;
+}
+
+/* =======================
+   MODAL KERANJANG
+======================= */
+
+.modal{
+    display:none;
+    position:fixed;
+    left:0;
+    top:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.6);
+    z-index:9999;
+}
+
+.modal-content{
+    width:90%;
+    max-width:700px;
+    background:white;
+    margin:60px auto;
+    padding:25px;
+    border-radius:12px;
+    animation:muncul .3s;
+}
+
+@keyframes muncul{
+
+from{
+transform:scale(.8);
+opacity:0;
+}
+
+to{
+transform:scale(1);
+opacity:1;
+}
+
+}
+
+.close{
+    float:right;
+    font-size:34px;
+    cursor:pointer;
+    color:red;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+table th{
+    background:#1565c0;
+    color:white;
+    padding:12px;
+}
+
+table td{
+    padding:12px;
+    border-bottom:1px solid #ddd;
+    text-align:center;
+}
+
+.total{
+    margin-top:20px;
+    text-align:right;
+    color:#1565c0;
+}
+
+.aksi{
+    display:flex;
+    justify-content:flex-end;
+    gap:15px;
+    margin-top:20px;
+}
+
+.checkout{
+    background:#2e7d32;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.checkout:hover{
+    background:#1b5e20;
+}
+
+.hapus{
+    background:#d32f2f;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.hapus:hover{
+    background:#b71c1c;
+}
+
+/* =======================
+   TENTANG & KONTAK
+======================= */
+
+#tentang,
+#kontak{
+    padding:70px 12%;
+    text-align:center;
+}
+
+#tentang p,
+#kontak p{
+    font-size:19px;
+    line-height:35px;
+}
+
+/* =======================
+   FOOTER
+======================= */
+
+footer{
+    background:#1565c0;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+/* =======================
+   RESPONSIVE
+======================= */
+
+@media(max-width:768px){
+
+header{
+    flex-direction:column;
+    gap:15px;
+}
+
+nav{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero h1{
+    font-size:36px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+.modal-content{
+    width:95%;
+}
+
+table{
+    font-size:14px;
+}
+
+}
+#kontak a{
+    text-decoration:none;
+    color:#25D366;
+    font-weight:bold;
+}
+
+#kontak a:hover{
+    color:#128C7E;
+}
